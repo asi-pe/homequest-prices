@@ -5,17 +5,17 @@
     "files_downloaded": 100,
     "files_matched": 100,
     "branches": 41,
-    "parsed": 23218,
-    "upserted": 23218,
+    "parsed": 23319,
+    "upserted": 23319,
     "sample_filenames": [
-      "PriceFull7290058140886-001-001-20261213-001013.xml",
-      "PriceFull7290058140886-001-001-20261213-121500.xml",
-      "PriceFull7290058140886-001-002-20261213-001017.xml",
-      "PriceFull7290058140886-001-002-20261213-121500.xml",
-      "PriceFull7290058140886-001-003-20261213-001010.xml"
+      "PriceFull7290058140886-001-001-20261214-001018.xml",
+      "PriceFull7290058140886-001-001-20261214-121500.xml",
+      "PriceFull7290058140886-001-002-20261214-001002.xml",
+      "PriceFull7290058140886-001-002-20261214-121500.xml",
+      "PriceFull7290058140886-001-003-20261214-001002.xml"
     ],
     "error": null,
-    "seconds": 172.4
+    "seconds": 144.8
   },
   {
     "chain": "SHUFERSAL",
@@ -23,17 +23,17 @@
     "files_downloaded": 100,
     "files_matched": 100,
     "branches": 100,
-    "parsed": 12313,
-    "upserted": 12313,
+    "parsed": 12327,
+    "upserted": 12327,
     "sample_filenames": [
-      "PriceFull7290027600007-001-001-20261213-030000.xml",
-      "PriceFull7290027600007-001-002-20261213-030000.xml",
-      "PriceFull7290027600007-001-003-20261213-030000.xml",
-      "PriceFull7290027600007-001-004-20261213-030000.xml",
-      "PriceFull7290027600007-001-005-20261213-030000.xml"
+      "PriceFull7290027600007-001-001-20261214-030000.xml",
+      "PriceFull7290027600007-001-002-20261214-030000.xml",
+      "PriceFull7290027600007-001-003-20261214-030000.xml",
+      "PriceFull7290027600007-001-004-20261214-030000.xml",
+      "PriceFull7290027600007-001-005-20261214-030000.xml"
     ],
     "error": null,
-    "seconds": 51.4
+    "seconds": 44.0
   },
   {
     "chain": "VICTORY_NEW_SOURCE",
@@ -45,7 +45,7 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": "RuntimeError: listing 7290696200003: URLError: <urlopen error timed out>",
-    "seconds": 42.7
+    "seconds": 42.6
   },
   {
     "chain": "YOHANANOF",
@@ -56,14 +56,14 @@
     "parsed": 20587,
     "upserted": 20587,
     "sample_filenames": [
-      "PriceFull7290803800003-000-001-20261213-004033.xml",
-      "PriceFull7290803800003-000-004-20261213-004033.xml",
-      "PriceFull7290803800003-000-005-20261213-004033.xml",
-      "PriceFull7290803800003-000-007-20261213-004033.xml",
-      "PriceFull7290803800003-000-008-20261213-004033.xml"
+      "PriceFull7290803800003-000-001-20261214-004032.xml",
+      "PriceFull7290803800003-000-004-20261214-004032.xml",
+      "PriceFull7290803800003-000-005-20261214-004032.xml",
+      "PriceFull7290803800003-000-007-20261214-004032.xml",
+      "PriceFull7290803800003-000-008-20261214-004032.xml"
     ],
     "error": null,
-    "seconds": 96.2
+    "seconds": 82.8
   },
   {
     "chain": "OSHER_AD",
@@ -71,17 +71,17 @@
     "files_downloaded": 72,
     "files_matched": 72,
     "branches": 24,
-    "parsed": 9525,
-    "upserted": 9525,
+    "parsed": 9517,
+    "upserted": 9517,
     "sample_filenames": [
-      "PriceFull7290103152017-001-001-20261213-080006.xml",
-      "PriceFull7290103152017-001-001-20261213-110501.xml",
-      "PriceFull7290103152017-001-001-20261213-140502.xml",
-      "PriceFull7290103152017-001-003-20261213-080005.xml",
-      "PriceFull7290103152017-001-003-20261213-110501.xml"
+      "PriceFull7290103152017-001-001-20261214-080014.xml",
+      "PriceFull7290103152017-001-001-20261214-110501.xml",
+      "PriceFull7290103152017-001-001-20261214-140502.xml",
+      "PriceFull7290103152017-001-003-20261214-080004.xml",
+      "PriceFull7290103152017-001-003-20261214-110501.xml"
     ],
     "error": null,
-    "seconds": 87.4
+    "seconds": 75.4
   },
   {
     "chain": "MAHSANI_ASHUK_NEW_SOURCE",
@@ -93,7 +93,7 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": "RuntimeError: listing 7290661400001: URLError: <urlopen error timed out>",
-    "seconds": 42.9
+    "seconds": 42.6
   },
   {
     "chain": "YAYNO_BITAN_AND_CARREFOUR",
@@ -105,6 +105,6 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": null,
-    "seconds": 314.5
+    "seconds": 314.4
   }
 ]
