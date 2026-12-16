@@ -4,18 +4,18 @@
     "label": "רמי לוי",
     "files_downloaded": 100,
     "files_matched": 100,
-    "branches": 32,
-    "parsed": 22999,
-    "upserted": 22999,
+    "branches": 38,
+    "parsed": 23222,
+    "upserted": 23222,
     "sample_filenames": [
-      "PriceFull7290058140886-001-001-20261215-001016.xml",
-      "PriceFull7290058140886-001-001-20261215-121502.xml",
-      "PriceFull7290058140886-001-002-20261215-001010.xml",
-      "PriceFull7290058140886-001-002-20261215-121501.xml",
-      "PriceFull7290058140886-001-003-20261215-001003.xml"
+      "PriceFull7290058140886-001-001-20261216-001002.xml",
+      "PriceFull7290058140886-001-001-20261216-121500.xml",
+      "PriceFull7290058140886-001-002-20261216-001004.xml",
+      "PriceFull7290058140886-001-002-20261216-121500.xml",
+      "PriceFull7290058140886-001-003-20261216-001015.xml"
     ],
     "error": null,
-    "seconds": 114.9
+    "seconds": 176.6
   },
   {
     "chain": "SHUFERSAL",
@@ -23,17 +23,17 @@
     "files_downloaded": 100,
     "files_matched": 100,
     "branches": 100,
-    "parsed": 12345,
-    "upserted": 12345,
+    "parsed": 12359,
+    "upserted": 12359,
     "sample_filenames": [
-      "PriceFull7290027600007-001-001-20261215-030000.xml",
-      "PriceFull7290027600007-001-002-20261215-030000.xml",
-      "PriceFull7290027600007-001-003-20261215-030000.xml",
-      "PriceFull7290027600007-001-004-20261215-030000.xml",
-      "PriceFull7290027600007-001-005-20261215-030000.xml"
+      "PriceFull7290027600007-001-001-20261216-030111.xml",
+      "PriceFull7290027600007-001-002-20261216-030111.xml",
+      "PriceFull7290027600007-001-003-20261216-030111.xml",
+      "PriceFull7290027600007-001-004-20261216-030111.xml",
+      "PriceFull7290027600007-001-005-20261216-030111.xml"
     ],
     "error": null,
-    "seconds": 43.5
+    "seconds": 32.4
   },
   {
     "chain": "VICTORY_NEW_SOURCE",
@@ -45,25 +45,25 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": "RuntimeError: listing 7290696200003: URLError: <urlopen error timed out>",
-    "seconds": 43.0
+    "seconds": 42.4
   },
   {
     "chain": "YOHANANOF",
     "label": "יוחננוף",
-    "files_downloaded": 100,
-    "files_matched": 100,
-    "branches": 53,
-    "parsed": 20567,
-    "upserted": 20567,
+    "files_downloaded": 66,
+    "files_matched": 66,
+    "branches": 66,
+    "parsed": 20529,
+    "upserted": 20529,
     "sample_filenames": [
-      "PriceFull7290803800003-000-001-20261215-004032.xml",
-      "PriceFull7290803800003-000-001-20261215-162956.xml",
-      "PriceFull7290803800003-000-004-20261215-004032.xml",
-      "PriceFull7290803800003-000-004-20261215-162956.xml",
-      "PriceFull7290803800003-000-005-20261215-004032.xml"
+      "PriceFull7290803800003-000-001-20261216-004100.xml",
+      "PriceFull7290803800003-000-004-20261216-004100.xml",
+      "PriceFull7290803800003-000-005-20261216-004100.xml",
+      "PriceFull7290803800003-000-007-20261216-004100.xml",
+      "PriceFull7290803800003-000-008-20261216-004100.xml"
     ],
     "error": null,
-    "seconds": 113.8
+    "seconds": 76.7
   },
   {
     "chain": "OSHER_AD",
@@ -71,17 +71,17 @@
     "files_downloaded": 72,
     "files_matched": 72,
     "branches": 24,
-    "parsed": 9506,
-    "upserted": 9506,
+    "parsed": 9505,
+    "upserted": 9505,
     "sample_filenames": [
-      "PriceFull7290103152017-001-001-20261215-080007.xml",
-      "PriceFull7290103152017-001-001-20261215-110501.xml",
-      "PriceFull7290103152017-001-001-20261215-140502.xml",
-      "PriceFull7290103152017-001-003-20261215-080010.xml",
-      "PriceFull7290103152017-001-003-20261215-110501.xml"
+      "PriceFull7290103152017-001-001-20261216-080006.xml",
+      "PriceFull7290103152017-001-001-20261216-110501.xml",
+      "PriceFull7290103152017-001-001-20261216-140502.xml",
+      "PriceFull7290103152017-001-003-20261216-080003.xml",
+      "PriceFull7290103152017-001-003-20261216-110501.xml"
     ],
     "error": null,
-    "seconds": 124.5
+    "seconds": 96.8
   },
   {
     "chain": "MAHSANI_ASHUK_NEW_SOURCE",
@@ -93,7 +93,7 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": "RuntimeError: listing 7290661400001: URLError: <urlopen error timed out>",
-    "seconds": 42.6
+    "seconds": 42.8
   },
   {
     "chain": "YAYNO_BITAN_AND_CARREFOUR",
@@ -105,6 +105,6 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": null,
-    "seconds": 314.5
+    "seconds": 314.8
   }
 ]
