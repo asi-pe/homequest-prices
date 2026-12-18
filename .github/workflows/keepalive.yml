@@ -42,10 +42,21 @@ jobs:
         run: |
           set -euo pipefail
 
-          code=$(curl -sS -m 30 -o /tmp/body.json -w '%{http_code}' \
-            "${SUPABASE_URL}/rest/v1/prices?select=updated_at&order=updated_at.desc&limit=1" \
-            -H "apikey: ${SUPABASE_ANON_KEY}" \
-            -H "Authorization: Bearer ${SUPABASE_ANON_KEY}")
+          for attempt in 1 2 3; do
+            code=$(curl -sS -m 30 -o /tmp/body.json -w '%{http_code}' \
+              "${SUPABASE_URL}/rest/v1/prices?select=updated_at&order=updated_at.desc&limit=1" \
+              -H "apikey: ${SUPABASE_ANON_KEY}" \
+              -H "Authorization: Bearer ${SUPABASE_ANON_KEY}" || true)
+
+            echo "Attempt ${attempt}: HTTP ${code}"
+            if [ "$code" = "200" ]; then
+              break
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Retrying in 20 seconds..."
+              sleep 20
+            fi
+          done
 
           echo "HTTP ${code}"
           cat /tmp/body.json
