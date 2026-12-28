@@ -5,17 +5,17 @@
     "files_downloaded": 100,
     "files_matched": 100,
     "branches": 63,
-    "parsed": 24446,
-    "upserted": 24446,
+    "parsed": 24435,
+    "upserted": 24435,
     "sample_filenames": [
-      "PriceFull7290058140886-001-001-20261227-001009.xml",
-      "PriceFull7290058140886-001-002-20261227-001011.xml",
-      "PriceFull7290058140886-001-003-20261227-001001.xml",
-      "PriceFull7290058140886-001-003-20261227-060006.xml",
-      "PriceFull7290058140886-001-005-20261227-072309.xml"
+      "PriceFull7290058140886-001-001-20261228-001003.xml",
+      "PriceFull7290058140886-001-002-20261228-001002.xml",
+      "PriceFull7290058140886-001-003-20261228-001015.xml",
+      "PriceFull7290058140886-001-003-20261228-060006.xml",
+      "PriceFull7290058140886-001-005-20261228-001017.xml"
     ],
     "error": null,
-    "seconds": 338.1
+    "seconds": 149.0
   },
   {
     "chain": "SHUFERSAL",
@@ -23,17 +23,17 @@
     "files_downloaded": 100,
     "files_matched": 100,
     "branches": 100,
-    "parsed": 12386,
-    "upserted": 12386,
+    "parsed": 12391,
+    "upserted": 12391,
     "sample_filenames": [
-      "PriceFull7290027600007-001-001-20261227-030000.xml",
-      "PriceFull7290027600007-001-002-20261227-030000.xml",
-      "PriceFull7290027600007-001-003-20261227-030000.xml",
-      "PriceFull7290027600007-001-004-20261227-030000.xml",
-      "PriceFull7290027600007-001-005-20261227-030000.xml"
+      "PriceFull7290027600007-001-001-20261228-030000.xml",
+      "PriceFull7290027600007-001-002-20261228-030000.xml",
+      "PriceFull7290027600007-001-003-20261228-030000.xml",
+      "PriceFull7290027600007-001-004-20261228-030000.xml",
+      "PriceFull7290027600007-001-005-20261228-030000.xml"
     ],
     "error": null,
-    "seconds": 39.6
+    "seconds": 39.1
   },
   {
     "chain": "VICTORY_NEW_SOURCE",
@@ -45,7 +45,7 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": "RuntimeError: listing 7290696200003: URLError: <urlopen error timed out>",
-    "seconds": 42.6
+    "seconds": 42.7
   },
   {
     "chain": "YOHANANOF",
@@ -53,17 +53,17 @@
     "files_downloaded": 47,
     "files_matched": 47,
     "branches": 47,
-    "parsed": 17750,
-    "upserted": 17750,
+    "parsed": 17734,
+    "upserted": 17734,
     "sample_filenames": [
-      "PriceFull7290803800003-000-001-20261227-004032.xml",
-      "PriceFull7290803800003-000-004-20261227-004032.xml",
-      "PriceFull7290803800003-000-005-20261227-004032.xml",
-      "PriceFull7290803800003-000-007-20261227-004032.xml",
-      "PriceFull7290803800003-000-008-20261227-004032.xml"
+      "PriceFull7290803800003-000-001-20261228-004038.xml",
+      "PriceFull7290803800003-000-004-20261228-004038.xml",
+      "PriceFull7290803800003-000-005-20261228-004038.xml",
+      "PriceFull7290803800003-000-007-20261228-004038.xml",
+      "PriceFull7290803800003-000-008-20261228-004038.xml"
     ],
     "error": null,
-    "seconds": 145.8
+    "seconds": 64.8
   },
   {
     "chain": "OSHER_AD",
@@ -71,17 +71,17 @@
     "files_downloaded": 24,
     "files_matched": 24,
     "branches": 24,
-    "parsed": 9460,
-    "upserted": 9460,
+    "parsed": 9454,
+    "upserted": 9454,
     "sample_filenames": [
-      "PriceFull7290103152017-001-001-20261227-080009.xml",
-      "PriceFull7290103152017-001-003-20261227-080006.xml",
-      "PriceFull7290103152017-001-005-20261227-080010.xml",
-      "PriceFull7290103152017-001-006-20261227-080015.xml",
-      "PriceFull7290103152017-001-009-20261227-080019.xml"
+      "PriceFull7290103152017-001-001-20261228-080018.xml",
+      "PriceFull7290103152017-001-003-20261228-080019.xml",
+      "PriceFull7290103152017-001-005-20261228-080017.xml",
+      "PriceFull7290103152017-001-006-20261228-080019.xml",
+      "PriceFull7290103152017-001-009-20261228-080014.xml"
     ],
     "error": null,
-    "seconds": 64.7
+    "seconds": 90.1
   },
   {
     "chain": "MAHSANI_ASHUK_NEW_SOURCE",
@@ -93,7 +93,7 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": "RuntimeError: listing 7290661400001: URLError: <urlopen error timed out>",
-    "seconds": 42.8
+    "seconds": 42.5
   },
   {
     "chain": "YAYNO_BITAN_AND_CARREFOUR",
