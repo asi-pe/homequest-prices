@@ -4,18 +4,18 @@
     "label": "רמי לוי",
     "files_downloaded": 100,
     "files_matched": 100,
-    "branches": 62,
-    "parsed": 24103,
-    "upserted": 24103,
+    "branches": 63,
+    "parsed": 24435,
+    "upserted": 24435,
     "sample_filenames": [
-      "PriceFull7290058140886-001-001-20261229-001001.xml",
-      "PriceFull7290058140886-001-002-20261229-001017.xml",
-      "PriceFull7290058140886-001-003-20261229-001019.xml",
-      "PriceFull7290058140886-001-003-20261229-060006.xml",
-      "PriceFull7290058140886-001-005-20261229-001000.xml"
+      "PriceFull7290058140886-001-001-20261230-001005.xml",
+      "PriceFull7290058140886-001-002-20261230-001003.xml",
+      "PriceFull7290058140886-001-003-20261230-001000.xml",
+      "PriceFull7290058140886-001-003-20261230-060006.xml",
+      "PriceFull7290058140886-001-005-20261230-001001.xml"
     ],
     "error": null,
-    "seconds": 454.3
+    "seconds": 142.0
   },
   {
     "chain": "SHUFERSAL",
@@ -23,17 +23,17 @@
     "files_downloaded": 100,
     "files_matched": 100,
     "branches": 100,
-    "parsed": 12397,
-    "upserted": 12397,
+    "parsed": 12406,
+    "upserted": 12406,
     "sample_filenames": [
-      "PriceFull7290027600007-001-001-20261229-030000.xml",
-      "PriceFull7290027600007-001-002-20261229-030000.xml",
-      "PriceFull7290027600007-001-003-20261229-030000.xml",
-      "PriceFull7290027600007-001-004-20261229-030000.xml",
-      "PriceFull7290027600007-001-005-20261229-030000.xml"
+      "PriceFull7290027600007-001-001-20261230-030000.xml",
+      "PriceFull7290027600007-001-002-20261230-030000.xml",
+      "PriceFull7290027600007-001-003-20261230-030000.xml",
+      "PriceFull7290027600007-001-004-20261230-030000.xml",
+      "PriceFull7290027600007-001-005-20261230-030000.xml"
     ],
     "error": null,
-    "seconds": 35.7
+    "seconds": 38.5
   },
   {
     "chain": "VICTORY_NEW_SOURCE",
@@ -53,17 +53,17 @@
     "files_downloaded": 47,
     "files_matched": 47,
     "branches": 47,
-    "parsed": 17733,
-    "upserted": 17733,
+    "parsed": 17731,
+    "upserted": 17731,
     "sample_filenames": [
-      "PriceFull7290803800003-000-001-20261229-004032.xml",
-      "PriceFull7290803800003-000-004-20261229-004032.xml",
-      "PriceFull7290803800003-000-005-20261229-004032.xml",
-      "PriceFull7290803800003-000-007-20261229-004032.xml",
-      "PriceFull7290803800003-000-008-20261229-004032.xml"
+      "PriceFull7290803800003-000-001-20261230-004101.xml",
+      "PriceFull7290803800003-000-004-20261230-004101.xml",
+      "PriceFull7290803800003-000-005-20261230-004101.xml",
+      "PriceFull7290803800003-000-007-20261230-004101.xml",
+      "PriceFull7290803800003-000-008-20261230-004101.xml"
     ],
     "error": null,
-    "seconds": 171.9
+    "seconds": 65.1
   },
   {
     "chain": "OSHER_AD",
@@ -71,17 +71,17 @@
     "files_downloaded": 24,
     "files_matched": 24,
     "branches": 24,
-    "parsed": 9448,
-    "upserted": 9448,
+    "parsed": 9436,
+    "upserted": 9436,
     "sample_filenames": [
-      "PriceFull7290103152017-001-001-20261229-080005.xml",
-      "PriceFull7290103152017-001-003-20261229-080006.xml",
-      "PriceFull7290103152017-001-005-20261229-080005.xml",
-      "PriceFull7290103152017-001-006-20261229-080002.xml",
-      "PriceFull7290103152017-001-009-20261229-080016.xml"
+      "PriceFull7290103152017-001-001-20261230-080014.xml",
+      "PriceFull7290103152017-001-003-20261230-080015.xml",
+      "PriceFull7290103152017-001-005-20261230-080008.xml",
+      "PriceFull7290103152017-001-006-20261230-080010.xml",
+      "PriceFull7290103152017-001-009-20261230-080019.xml"
     ],
     "error": null,
-    "seconds": 68.7
+    "seconds": 29.9
   },
   {
     "chain": "MAHSANI_ASHUK_NEW_SOURCE",
@@ -93,7 +93,7 @@
     "upserted": 0,
     "sample_filenames": [],
     "error": "RuntimeError: listing 7290661400001: URLError: <urlopen error timed out>",
-    "seconds": 42.6
+    "seconds": 42.9
   },
   {
     "chain": "YAYNO_BITAN_AND_CARREFOUR",
