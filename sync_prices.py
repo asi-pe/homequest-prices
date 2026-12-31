@@ -214,6 +214,75 @@ def download_chain_laibcatalog(chain_name, dest_dir):
         raise RuntimeError("; ".join(errors) or "no PriceFull entries in the listing")
 
 
+# prices.carrefour.co.il drops connections from outside Israel (every GitHub run on
+# 2026-12-31 timed out four times and gave up), and the library cannot run on the
+# Windows machine that does have an Israeli IP (it imports the Unix-only `fcntl`).
+# The page itself is simple: it embeds today's folder name (`const path = '...'`)
+# and the file list (`files = [{"name": ...}]`), and each file is served at
+# /<folder>/<name>. Verified 2026-12-31: 175 PriceFull files, ~400 KB each.
+CARREFOUR_BASE = "https://prices.carrefour.co.il"
+CARREFOUR_CHAINS = {"YAYNO_BITAN_AND_CARREFOUR"}
+
+
+def download_chain_carrefour(chain_name, dest_dir):
+    """Download the newest PriceFull file per branch from the Carrefour site."""
+    import json
+    import re
+    import urllib.request
+
+    def _get(url, attempts=2):
+        last = None
+        for i in range(attempts):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    return resp.read()
+            except Exception as e:  # noqa: BLE001 - retried below, re-raised if final
+                last = e
+                if i < attempts - 1:
+                    time.sleep(2)
+        raise last
+
+    page = _get(CARREFOUR_BASE + "/").decode("utf-8", errors="replace")
+    folder = re.search(r"const path = '(\d{8})'", page)
+    listing = re.search(r"files = (\[\{.*?\}\])", page, re.S)
+    if not folder or not listing:
+        raise RuntimeError("carrefour: page layout changed (no folder or file list found)")
+    folder = folder.group(1)
+    entries = json.loads(listing.group(1))
+
+    full = [e["name"] for e in entries if str(e.get("name", "")).startswith("PriceFull")]
+    # Name: PriceFull<chain>-<subchain>-<branch>-<yyyymmdd>-<hhmmss>.gz -> newest first.
+    full.sort(key=lambda n: n.split("-")[-2:], reverse=True)
+
+    downloaded = 0
+    errors = []
+    seen_branches = set()
+    for name in full:
+        if downloaded >= FILES_PER_CHAIN:
+            break
+        parts = name.split("-")
+        branch = "-".join(parts[1:3]) if len(parts) >= 5 else name
+        if branch in seen_branches:
+            continue
+        seen_branches.add(branch)
+        try:
+            blob = _get(f"{CARREFOUR_BASE}/{folder}/{name}")
+        except Exception as e:  # noqa: BLE001 - skip one file, keep the rest
+            msg = f"download {name}: {type(e).__name__}: {e}"
+            print(f"  carrefour {msg}")
+            errors.append(msg)
+            continue
+        with open(os.path.join(dest_dir, name), "wb") as fh:
+            fh.write(blob)
+        downloaded += 1
+        time.sleep(0.3)  # stay polite to the host, same as laibcatalog
+
+    print(f"  carrefour: downloaded {downloaded} branch files from folder {folder}")
+    if downloaded == 0:
+        raise RuntimeError("; ".join(errors) or "no PriceFull files in today's listing")
+
+
 def download_chain(chain_name, dest_dir):
     """Download the latest price files for one chain into dest_dir.
 
@@ -222,6 +291,9 @@ def download_chain(chain_name, dest_dir):
     """
     if chain_name in LAIBCATALOG_CHAINS:
         download_chain_laibcatalog(chain_name, dest_dir)
+        return
+    if chain_name in CARREFOUR_CHAINS:
+        download_chain_carrefour(chain_name, dest_dir)
         return
 
     from il_supermarket_scarper import ScarpingTask

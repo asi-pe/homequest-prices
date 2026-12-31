@@ -64,7 +64,10 @@ jobs:
         env:
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-          SYNC_CHAINS: ${{ inputs.chains }}
+          # Victory, Mahsani Ashuk and Carrefour only answer Israeli IPs, so the cloud
+          # runner always times out on them; they run from the home PC instead
+          # (run_local_sync.ps1). A manual run can still name any chain.
+          SYNC_CHAINS: ${{ inputs.chains || 'RAMI_LEVY,SHUFERSAL,YOHANANOF,OSHER_AD' }}
           FILES_PER_CHAIN: ${{ inputs.files_per_chain }}
         run: python sync_prices.py
 
